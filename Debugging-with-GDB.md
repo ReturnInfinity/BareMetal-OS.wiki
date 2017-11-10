@@ -1,5 +1,5 @@
-Debugging
-=========
+Debugging with GDB
+==================
 
 To debug the operating system, you'll need [QEMU](https://www.qemu.org/) and [GDB](https://www.gnu.org/software/gdb/) installed.
 
