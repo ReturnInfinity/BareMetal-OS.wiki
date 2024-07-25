@@ -1,4 +1,4 @@
-# FAQ's about BareMetal OS
+# BareMetal OS FAQ
 
 What does it run on?
 > Any 64-bit AMD or Intel system. Virtualized systems as well. An ARM and/or RISC-V rewrite would be considered once hardware is standardized.
