@@ -1,0 +1,1 @@
+Pure64 starts as soon as the BIOS or UEFI boot loader is finished.
