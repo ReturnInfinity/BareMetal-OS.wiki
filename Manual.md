@@ -2,7 +2,7 @@ The BareMetal OS Manual
 
 # Architecture
 
-BareMetal OS is a [Exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [Single Address Space](https://en.wikipedia.org/wiki/Single_address_space_operating_system) Operating System.
+BareMetal OS is a [exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [single address space](https://en.wikipedia.org/wiki/Single_address_space_operating_system) operating system.
 
 It is written in [assembly](https://en.wikipedia.org/wiki/Assembly_language) to achieve high-performance computing with minimal footprint with a "just enough operating system" [JeOS](https://en.wikipedia.org/wiki/JeOS) approach.
 
