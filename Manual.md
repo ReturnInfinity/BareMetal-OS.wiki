@@ -12,7 +12,7 @@ The premise of the OS is to "do one thing well" and that is to execute a program
 
 # Minimum requirements
 
-- Any 64-bit x86 CPU (AMD/Intel)
+- A physical or virtual 64-bit x86-based system (AMD/Intel)
 - 8 MiB of RAM
 - A NVMe, AHCI (SATA), Virtio-Block, or IDE storage device
 
