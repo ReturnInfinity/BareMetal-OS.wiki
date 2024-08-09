@@ -1,5 +1,3 @@
-The BareMetal OS Manual
-
 # Architecture
 
 BareMetal OS is a [exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [single address space](https://en.wikipedia.org/wiki/Single_address_space_operating_system) operating system.
@@ -7,6 +5,10 @@ BareMetal OS is a [exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [si
 It is written in [assembly](https://en.wikipedia.org/wiki/Assembly_language) to achieve high-performance computing with minimal footprint with a "just enough operating system" [JeOS](https://en.wikipedia.org/wiki/JeOS) approach.
 
 The operating system is primarily targeted towards physical and [virtualized](https://en.wikipedia.org/wiki/Virtualization) environments for [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing), or [HPCs](https://en.wikipedia.org/wiki/High-performance_computing) due to its design as a [lightweight kernel](https://en.wikipedia.org/wiki/Lightweight_kernel_operating_system). It could be used as a [unikernel](https://en.wikipedia.org/wiki/Unikernel).
+
+> “Do not try to do everything. Do one thing well.” — Steve Jobs
+
+The premise of the OS is to "do one thing well" and that is to execute a program.
 
 # Minimum requirements
 
