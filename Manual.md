@@ -4,6 +4,10 @@ The BareMetal OS Manual
 
 BareMetal OS is a [Exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [Single Address Space](https://en.wikipedia.org/wiki/Single_address_space_operating_system) Operating System.
 
+It is written in [assembly](https://en.wikipedia.org/wiki/Assembly_language) to achieve high-performance computing with minimal footprint with a "just enough operating system" [JeOS](https://en.wikipedia.org/wiki/JeOS) approach.
+
+The operating system is primarily targeted towards physical and [virtualized](https://en.wikipedia.org/wiki/Virtualization) environments for [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing), or [HPCs](https://en.wikipedia.org/wiki/High-performance_computing) due to its design as a [lightweight kernel](https://en.wikipedia.org/wiki/Lightweight_kernel_operating_system). It could be used as a [unikernel](https://en.wikipedia.org/wiki/Unikernel).
+
 ## Minimum requirements
 
 - Any 64-bit x86 CPU (AMD/Intel)
