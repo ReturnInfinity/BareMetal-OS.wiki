@@ -8,11 +8,11 @@ It is written in [assembly](https://en.wikipedia.org/wiki/Assembly_language) to 
 
 The operating system is primarily targeted towards physical and [virtualized](https://en.wikipedia.org/wiki/Virtualization) environments for [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing), or [HPCs](https://en.wikipedia.org/wiki/High-performance_computing) due to its design as a [lightweight kernel](https://en.wikipedia.org/wiki/Lightweight_kernel_operating_system). It could be used as a [unikernel](https://en.wikipedia.org/wiki/Unikernel).
 
-## Minimum requirements
+# Minimum requirements
 
 - Any 64-bit x86 CPU (AMD/Intel)
 - 8 MiB of RAM
-- A NVMe / AHCI (SATA) / Virtio-Block / IDE storage device
+- A NVMe, AHCI (SATA), Virtio-Block, or IDE storage device
 
 Notes on the minimum requirements
 - The kernel uses the first 4MiB of RAM. The kernel itself is only 16,384 bytes and the rest of the 4MiB is used for the various memory structures needed for 64-bit operation (GDT, IDT, PML4), buffers, and CPU stacks.
@@ -37,10 +37,10 @@ Top row (Pure64):
 - Pure64 has started all other CPU cores and built the info map for the kernel
 
 Bottom row (BareMetal):
-- The kernel has completed basic initialization
-- The kernel has completed initialization of the bus
-- The kernel has completed initialization of the storage
-- The kernel has completed initialization of the network
+- The kernel has completed architecture-specific initialization
+- The kernel has completed bus initialization
+- The kernel has completed storage initialization
+- The kernel has completed network initialization
 
 If a square is missing it means that the step it represents did not complete. Please open an issue with the details of your system if this is the case.
 
@@ -58,6 +58,6 @@ Some basic details about the system will be displayed (Core count and speed, mem
 - `exec` - Execute the program that was loaded into memory
 - `peek`, `poke`, `dump` - Commands for reading and writing memory
 
-## "Rolling" command prompt
+## The "rolling" command prompt
 
-The Monitor has a "rolling" command line. This means the screen will not scroll as you enter more commands - it will instead "roll" back to the top. The Yellow/Orange line delineates the current bottom of the screen. This was done for performance and memory space reasons. A 1024x768x32bpp frame buffer would require 3MiB of RAM. 1920x1080x32bpp would require 8MiB.
+The Monitor has a "rolling" command prompt - which is somewhat unusual. This means the screen will not scroll as you enter more commands - it will instead "rollover" back to the top of the screen. The Yellow/Orange line delineates the current bottom of the screen. This was done for performance and memory reasons. A 1024x768x32bpp frame buffer would require 3MiB of RAM. 1920x1080x32bpp would require 8MiB.
