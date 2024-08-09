@@ -1,5 +1,19 @@
 The BareMetal OS Manual
 
+# Architecture
+
+BareMetal OS is a [Exokernel](https://en.wikipedia.org/wiki/Exokernel)-based [Single Address Space](https://en.wikipedia.org/wiki/Single_address_space_operating_system) Operating System.
+
+## Minimum requirements
+
+- Any 64-bit x86 CPU (AMD/Intel)
+- 8 MiB of RAM
+- A NVMe / AHCI (SATA) / Virtio-Block / IDE storage device
+
+Notes on the minimum requirements
+- The kernel uses the first 4MiB of RAM. The kernel itself is only 16,384 bytes and the rest of the 4MiB is used for the various memory structures needed for 64-bit operation (GDT, IDT, PML4), buffers, and CPU stacks.
+- All other available memory is mapped to the [higher half](https://en.wikipedia.org/wiki/X86-64#Canonical_form_addresses) of memory. This memory is only for the running application.
+
 # Startup
 
 The system will boot via BIOS or UEFI. This boot process will load Pure64, BareMetal, and Monitor to memory. PXE boot via BIOS is also possible.
