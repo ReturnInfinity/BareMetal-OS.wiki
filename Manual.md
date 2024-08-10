@@ -8,7 +8,7 @@ The operating system is primarily targeted towards physical and [virtualized](ht
 
 > “Do not try to do everything. Do one thing well.” — Steve Jobs
 
-The premise of the OS is to "do one thing well" and that is to execute a program.
+The premise of the OS is to "do one thing well" and that is to execute a program with zero overhead.
 
 # Minimum requirements
 
