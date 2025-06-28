@@ -35,14 +35,22 @@ These squares represent the following (starting at the top left moving across):
 Top row (Pure64):
 - Pure64 has entered 64-bit mode
 - Pure64 has transitioned to using its final page map
-- Pure64 has built the interrupt map, parsed the ACPI information, and configured the BSP
+- Pure64 has configured interrupts and parsed the memory map
+- Pure64 has parsed the ACPI information
+- Pure64 has configured the BSP
+- Pure64 has configured the timer
 - Pure64 has started all other CPU cores and built the info map for the kernel
+- Pure64 has started the kernel
 
 Bottom row (BareMetal):
-- The kernel has completed architecture-specific initialization
-- The kernel has completed bus initialization
-- The kernel has completed storage initialization
-- The kernel has completed network initialization
+- BareMetal has configured video output
+- BareMetal has configured the APICs and timer
+- BareMetal has configured the CPU cores
+- BareMetal has completed bus initialization
+- BareMetal has completed storage initialization
+- BareMetal has completed network initialization
+- BareMetal has configure the HID
+- BareMetal has started the payload
 
 If a square is missing it means that the step it represents did not complete. Please open an issue with the details of your system if this is the case.
 
