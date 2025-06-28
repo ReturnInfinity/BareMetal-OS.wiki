@@ -49,7 +49,7 @@ Bottom row (BareMetal):
 - BareMetal has completed bus initialization
 - BareMetal has completed storage initialization
 - BareMetal has completed network initialization
-- BareMetal has configure the HID
+- BareMetal has configured supported HIDs
 - BareMetal has started the payload
 
 If a square is missing it means that the step it represents did not complete. Please open an issue with the details of your system if this is the case.
