@@ -43,14 +43,14 @@ Top row (Pure64):
 - Pure64 has started the kernel
 
 Bottom row (BareMetal):
-- BareMetal has configured video output
-- BareMetal has configured the APICs and timer
-- BareMetal has configured the CPU cores
-- BareMetal has completed bus initialization
-- BareMetal has completed storage initialization
-- BareMetal has completed network initialization
-- BareMetal has configured supported HIDs
-- BareMetal has started the payload
+- BareMetal has configured video output, APICs and timer (init_64)
+- BareMetal has configured the CPU core (init_64)
+- BareMetal has completed PCI-e bus initialization (init_bus)
+- BareMetal has completed xHCI bus initialization (init_bus)
+- BareMetal has completed storage initialization (init_nvs)
+- BareMetal has completed network initialization (init_net)
+- BareMetal has configured supported HIDs (init_hid)
+- BareMetal has started the payload (init_sys)
 
 If a square is missing it means that the step it represents did not complete. Please open an issue with the details of your system if this is the case.
 
